@@ -1,0 +1,31 @@
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\JPS11 6414.exe.config
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\JPS11 6414.exe
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\JPS11 6414.pdb
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\obj\Debug\JPS11 6414.csproj.AssemblyReference.cache
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\obj\Debug\JPS11 6414.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\obj\Debug\JPS11 6414.exe
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\obj\Debug\JPS11 6414.pdb
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\obj\Debug\JPS11 6414.exe.config
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\FFmpeg.AutoGen.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.Asio.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.Core.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.Midi.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.Wasapi.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.WinForms.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.WinMM.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\System.Security.AccessControl.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\FFmpeg.AutoGen.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.Asio.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.Core.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.Midi.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.Wasapi.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.WinForms.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\NAudio.WinMM.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\System.Security.AccessControl.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\UCLAB801\source\repos\JPS11 6414\JPS11 6414\obj\Debug\JPS11 6414.csproj.Up2Date
